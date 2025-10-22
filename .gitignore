@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# User configuration
+config.json
+
+# Logs
+debug.log
+*.log
+
+# Backup files
+*.backup
+*.bak
+
+# Test files
+test.txt
+
+# Project files
+*.pxl
+*_layer*.png
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
